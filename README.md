@@ -1,8 +1,8 @@
 # Welcome to Ubislop!
 
 ## Our projects:
-### Just Dance Kiwi
-
+- Just Dance Kiwi
+- Just Dance Kiwi Install script **For Linux**
 
 ## More info coming soon!
 
