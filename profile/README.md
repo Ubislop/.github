@@ -1,3 +1,6 @@
+<img width="6912" height="3456" alt="image" src="https://github.com/user-attachments/assets/fa571bc3-dcb1-4ce3-9616-5eb07e5d1aba" />
+
+
 # Welcome to Ubislop!
 
 We are the fan-modding group behind **Just Dance KIWI** — bringing custom tracks, fresh UI, and playable PC builds to the rhythm game community.
