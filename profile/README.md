@@ -1,4 +1,4 @@
-# Welcome to Ubislop! 🥝🕺
+# Welcome to Ubislop!
 
 We are the fan-modding group behind **Just Dance KIWI** — bringing custom tracks, fresh UI, and playable PC builds to the rhythm game community.
 
