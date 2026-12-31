@@ -1,15 +1,11 @@
-# Welcome to Ubislop!
+# Welcome to Ubislop! 🥝🕺
 
-## Our projects:
-- Just Dance Kiwi
-- Just Dance Kiwi Install script **For Linux**
+We are the fan-modding group behind **Just Dance KIWI** — bringing custom tracks, fresh UI, and playable PC builds to the rhythm game community.
 
-## More info coming soon!
+## 🕹️ Our Projects
+* **[Just-Dance-KIWI](https://github.com/Ubislop/JustDance-Kiwi)** – Our flagship modded PC release packed with custom maps and a kiwi-infused interface.
 
-Ubislop serves as a type of side-project for me, and i hope that my games do well without *Ubisoft Entertainment* striking me.
+## ⚠️ Disclaimer & Copyright
+© 2026–2027 **Ubislop**. 
 
-## License & Disclaimer
-
-© 2026–2027 **Ubislop**. All rights reserved for custom code, UI modifications, and original assets.
-
-*Just Dance* and all related logos, characters, and music are trademarks or registered trademarks of **Ubisoft Entertainment**. *Just Dance KIWI* is an unofficial, non-profit fan modification and is not affiliated with, endorsed, or sponsored by Ubisoft.
+*Ubislop* is a parody fan collective and is **not** affiliated with, endorsed, or sponsored by Ubisoft Entertainment. *Just Dance* and all related trademarks, music, and visual assets belong to their respective owners. All projects here are strictly non-commercial fan creations.
